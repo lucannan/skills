@@ -1,0 +1,20 @@
+{
+  "name": "lucannan-skills",
+  "version": "1.0.0",
+  "description": "AI Agent Skills collection by lucannan - includes OpenSpec SDD guide and more",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucannan/skills.git"
+  },
+  "homepage": "https://skills.sh/lucannan/skills",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "sdd",
+    "openspec",
+    "spec-driven-development",
+    "workflow"
+  ],
+  "author": "lucannan",
+  "license": "MIT"
+}
